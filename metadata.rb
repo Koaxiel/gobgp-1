@@ -11,5 +11,5 @@ supports         'centos'
 
 chef_version     '>= 15.3'
 
-depends          'ark', '>= 7.0'
-depends          'systemd'
+depends 'ark', '>= 7.0'
+depends 'systemd'

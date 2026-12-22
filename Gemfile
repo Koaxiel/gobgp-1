@@ -18,5 +18,5 @@ end
 
 group :lint do
   gem 'foodcritic'
-  gem 'rubocop', '= 0.65.0'
+  gem 'rubocop'
 end
