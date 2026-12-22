@@ -9,7 +9,7 @@ source_url       'https://github.com/criteo-cookbooks/gobgp'
 version          '2.5.0'
 supports         'centos'
 
-chef_version     '>= 12.14.34'
+chef_version     '>= 15.3'
 
-depends          'ark'
+depends          'ark', '>= 7.0'
 depends          'systemd'
