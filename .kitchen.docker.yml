@@ -3,7 +3,6 @@
 driver:
   name: dokken
   chef_version: 18 # ark 7 requires chef >= 15.3
-  chef_license: accept-no-persist
   privileged: true # because Docker and SystemD/Upstart
 
 transport:
@@ -11,6 +10,7 @@ transport:
 
 provisioner:
   name: dokken
+  chef_license: accept-no-persist
 
 verifier:
   name: inspec
